@@ -1,2 +1,0 @@
-# Belissimo.uz
-Europa.
